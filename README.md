@@ -1,7 +1,7 @@
 # Prompting Master Brain
 
 <p align="center">
-  <img src="assets/images/cover.jpg" alt="Prompting Master Brain: one brain for prompting Claude, Gemini and Codex" width="100%"/>
+  <img src="assets/images/cover.svg" alt="Prompting Master Brain: one brain for prompting Claude, Gemini and Codex. The vault's real note graph (60 notes, 526 links) wired to the Claude, OpenAI, Gemini and Obsidian logos." width="100%"/>
 </p>
 
 <p align="center">
@@ -22,8 +22,10 @@ Every claim links to an official source, dated. Where the docs say nothing, the 
 
 ## How it works
 
+20 official prompting guides go in. Five plain-language guides come out. Every line below is a real citation from a doc to the guide that uses it.
+
 <p align="center">
-  <img src="assets/images/how-it-works.jpg" alt="How Prompting Master Brain works: your prompts, transcripts and evals go in; a comparison matrix, playbooks, migration checklists, debugging fixes and eval rubrics come out for Claude, Gemini and Codex" width="100%"/>
+  <img src="assets/images/how-it-works.svg" alt="How it works: 20 official docs from Anthropic, OpenAI, Google and the AGENTS.md spec feed 5 guides (comparison matrix, pattern playbooks, migration checklists, debugging fixes, eval rubric). Each line is a real citation." width="100%"/>
 </p>
 
 ## What's inside
@@ -121,6 +123,12 @@ Prompting Master Brain recommend? Review my file: <paste it>
 ```
 
 The agent answers from the brain first, cites the note and official link, and tells you plainly when the brain has no data.
+
+Here is what that looks like with a real question and the brain's real answer:
+
+<p align="center">
+  <img src="assets/images/example-answer.svg" alt="Example: you ask what the 3 biggest differences are between prompting Claude and Gemini. The brain answers with 3 points (long documents, reasoning, level of detail), each citing its official source." width="100%"/>
+</p>
 
 ## Prompt examples from the brain
 
