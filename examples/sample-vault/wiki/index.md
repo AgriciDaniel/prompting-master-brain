@@ -3,10 +3,10 @@ type: "index"
 title: "Index"
 domain: "Cross-model prompt engineering, system instructions, structured outputs, tool use, and evaluation workflows for Anthropic Claude, Google Gemini, and OpenAI Codex"
 status: "active"
-created: "2026-05-16"
-updated: "2026-05-16"
+created: "2026-12-10"
+updated: "2026-12-10"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/index"
   - "confidence/practitioner"
 confidence: "practitioner"
@@ -57,11 +57,14 @@ source_urls: []
 - [[Weekly Report]]
 - [[Approval Queue]]
 
-## Seeded Unknowns
+## Open Unknowns
 
-- [[What current official source resolves the highest-risk claim]]
-- [[Evidence coverage not yet verified]]
-- [[Source-to-claim spot-check probe]]
+- [[When Should Extended Thinking Replace Prompt Chaining]]
+- [[How Do Structured Output Schemas Differ Across Vendors]]
+- [[Cross-Vendor Reasoning Effort Parity Gap]]
+- [[Prompt Caching Cross-Provider Portability Gap]]
+- [[Cross-Model Prompt Migration Parity Probe]]
+- [[XML Tags vs Markdown Delimiters Compliance Probe]]
 
 ## Policy Notes
 
@@ -73,9 +76,9 @@ source_urls: []
 
 ## Canon Folds
 
-- [[Canon Method 001]]
-- [[Canon Method 002]]
-- [[Canon Method 003]]
+- [[Anthropic Claude Prompting Canon]]
+- [[Google Gemini Prompting Canon]]
+- [[OpenAI and Codex Prompting Canon]]
 
 ## Hubs
 
@@ -100,3 +103,7 @@ source_urls: []
 - [[Gemini Thinking and Reasoning]]
 - [[Gemini Long Context Prompting]]
 - [[OpenAI and Codex Prompt Engineering]]
+
+## Research Pack
+
+- [[research-pack-2026-12-10]]

@@ -1,25 +1,25 @@
 ---
 generated_by: "brainstein"
 type: "canon"
-title: "015. Extended thinking - Claude Platform Docs"
+title: "014. Extended thinking - Claude Platform Docs"
 domain: "Cross-model prompt engineering, system instructions, structured outputs, tool use, and evaluation workflows for Anthropic Claude, Google Gemini, and OpenAI Codex"
 status: "active"
 created: "2026-05-16"
 updated: "2026-05-16"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/canon"
   - "confidence/evidence-based"
 confidence: "evidence-based"
 related:
-  - "[[OpenAI and Codex Prompt Engineering]]"
+  - "[[Anthropic Claude Prompting Canon]]"
 source_urls:
   - "https://platform.claude.com/docs/en/build-with-claude/extended-thinking"
 ---
 
-# 015. Extended thinking - Claude Platform Docs
+# 014. Extended thinking - Claude Platform Docs
 
-Ledger: 015 | source: Extended thinking - Claude Platform Docs | confidence: evidence-based | fold: [[OpenAI and Codex Prompt Engineering]] | status: captured.
+Ledger: 014 | source: Extended thinking - Claude Platform Docs | confidence: evidence-based | fold: [[Anthropic Claude Prompting Canon]] | status: captured.
 
 ## What It Says
 
@@ -38,6 +38,6 @@ Source: [Extended thinking - Claude Platform Docs](https://platform.claude.com/d
 
 ## Brain Hooks
 
-- Folded concept: [[OpenAI and Codex Prompt Engineering]]
+- Folded concept: [[Anthropic Claude Prompting Canon]]
 - Source ledger: `references/source-ledger.json`
 - Verification path: [[Claim Verification Flow]]

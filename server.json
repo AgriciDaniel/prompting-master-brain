@@ -1,0 +1,47 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "local.brainstein/prompting-master-brain",
+  "title": "Prompting Master Brain",
+  "description": "Read-only stateless MCP 2.0 (2026-07-28) server for Prompting Master Brain with embedded skills and note, claim, and source resources.",
+  "version": "1.0.0",
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "protocolVersion": "2026-07-28",
+      "stateless": true,
+      "readOnly": true,
+      "extensions": [
+        "io.modelcontextprotocol/skills"
+      ],
+      "tools": [
+        "search_brain",
+        "read_note",
+        "list_claims",
+        "get_sources",
+        "get_brain_health"
+      ],
+      "resourceSchemes": [
+        "note://",
+        "claim://",
+        "source://",
+        "skill://"
+      ],
+      "stdioCommand": "python3 -I scripts/brain_mcp_server.py --transport stdio",
+      "httpLoopbackCommand": "python3 -I scripts/brain_mcp_server.py --transport http --host 127.0.0.1 --port 8765",
+      "transports": {
+        "stdio": {
+          "command": "python3",
+          "args": [
+            "-I",
+            "scripts/brain_mcp_server.py",
+            "--transport",
+            "stdio"
+          ]
+        },
+        "http": {
+          "url": "http://127.0.0.1:8765/mcp",
+          "loopbackOnly": true
+        }
+      }
+    }
+  }
+}

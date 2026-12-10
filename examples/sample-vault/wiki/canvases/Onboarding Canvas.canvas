@@ -48,7 +48,7 @@
     {
       "id": "gap",
       "type": "file",
-      "file": "wiki/gaps/Evidence coverage not yet verified.md",
+      "file": "wiki/gaps/Cross-Vendor Reasoning Effort Parity Gap.md",
       "x": 0,
       "y": 250,
       "width": 320,
@@ -57,7 +57,7 @@
     {
       "id": "question",
       "type": "file",
-      "file": "wiki/questions/What current official source resolves the highest-risk claim.md",
+      "file": "wiki/questions/When Should Extended Thinking Replace Prompt Chaining.md",
       "x": 0,
       "y": 500,
       "width": 340,
@@ -66,7 +66,7 @@
     {
       "id": "experiment",
       "type": "file",
-      "file": "wiki/experiments/Source-to-claim spot-check probe.md",
+      "file": "wiki/experiments/Cross-Model Prompt Migration Parity Probe.md",
       "x": 380,
       "y": 540,
       "width": 330,

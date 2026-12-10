@@ -57,7 +57,7 @@ status: "active"
 created: "{_today()}"
 updated: "{_today()}"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/source"
   - "confidence/practitioner"
 confidence: "practitioner"

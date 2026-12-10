@@ -6,7 +6,7 @@ status: "draft"
 created: "{{date}}"
 updated: "{{date}}"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/source"
   - "confidence/practitioner"
 confidence: "practitioner"

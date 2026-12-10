@@ -3,10 +3,10 @@ type: "dashboard"
 title: "Dashboard"
 domain: "Cross-model prompt engineering, system instructions, structured outputs, tool use, and evaluation workflows for Anthropic Claude, Google Gemini, and OpenAI Codex"
 status: "evergreen"
-created: "{{date}}"
-updated: "{{date}}"
+created: "2026-12-10"
+updated: "2026-12-10"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/dashboard"
   - "confidence/practitioner"
 confidence: "practitioner"
@@ -18,9 +18,9 @@ related:
   - "[[Overview]]"
   - "[[Hot]]"
   - "[[Log]]"
-  - "[[Evidence coverage not yet verified]]"
-  - "[[What current official source resolves the highest-risk claim]]"
-  - "[[Source-to-claim spot-check probe]]"
+  - "[[Cross-Vendor Reasoning Effort Parity Gap]]"
+  - "[[When Should Extended Thinking Replace Prompt Chaining]]"
+  - "[[Cross-Model Prompt Migration Parity Probe]]"
 source_urls: []
 ---
 
@@ -52,15 +52,18 @@ Live views of the vault, built with Obsidian Bases (a core plugin, Obsidian 1.9 
 
 ### Gaps
 
-- [[Evidence coverage not yet verified]]
+- [[Cross-Vendor Reasoning Effort Parity Gap]]
+- [[Prompt Caching Cross-Provider Portability Gap]]
 
 ### Questions
 
-- [[What current official source resolves the highest-risk claim]]
+- [[When Should Extended Thinking Replace Prompt Chaining]]
+- [[How Do Structured Output Schemas Differ Across Vendors]]
 
 ### Experiments
 
-- [[Source-to-claim spot-check probe]]
+- [[Cross-Model Prompt Migration Parity Probe]]
+- [[XML Tags vs Markdown Delimiters Compliance Probe]]
 
 Watch for `> [!gap]`, `> [!question]`, `> [!contradiction]`, `> [!stale]`, and `> [!done]` callouts in seed notes.
 

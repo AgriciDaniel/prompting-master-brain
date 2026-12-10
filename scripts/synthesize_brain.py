@@ -13,7 +13,7 @@ from typing import Any
 
 REPO = Path(__file__).resolve().parent.parent
 DOMAIN = "Cross-model prompt engineering, system instructions, structured outputs, tool use, and evaluation workflows for Anthropic Claude, Google Gemini, and OpenAI Codex"
-DOMAIN_SLUG = "cross-model-prompt-engineering-system-instructions-structured-ou"
+DOMAIN_SLUG = "prompt-engineering"
 # Notes carrying this property are rebuilt by Brainstein's scripts. Delete it from a note to keep your edits.
 GENERATED_MARKER = 'generated_by: "brainstein"'
 CONFIDENCE_LEVELS = {"evidence-based", "practitioner", "contested", "folklore"}
@@ -59,7 +59,7 @@ status: "draft"
 created: "{today}"
 updated: "{today}"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/deliverable"
   - "confidence/practitioner"
 confidence: "practitioner"
@@ -95,7 +95,7 @@ status: "draft"
 created: "{today}"
 updated: "{today}"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/deliverable"
   - "confidence/practitioner"
 confidence: "practitioner"
@@ -130,7 +130,7 @@ status: "draft"
 created: "{today}"
 updated: "{today}"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/report"
   - "confidence/practitioner"
 confidence: "practitioner"
@@ -199,9 +199,17 @@ def fold_source_ledger(vault: Path, *, sync_repo_canon: bool = False) -> int:
         backlink = f"`references/canon/{canon_name}`" if sync_repo_canon else f"[[wiki/sources/canon/{canon_name[:-3]}|{index:03d}. {title}]]"
         if not curated_title:
             write_generated(vault / "wiki" / "concepts" / f"{concept_title}.md", concept_source_note(index, title, source, level, backlink))
-        index_rows.append(f"| {index:03d} | [{title}]({canon_name}) | {level} | [[{concept_title}]] | captured | {url} |")
+        canon_link = f"[{title}]({canon_name})" if sync_repo_canon else f"[[wiki/sources/canon/{canon_name[:-3]}|{title}]]"
+        index_rows.append(f"| {index:03d} | {canon_link} | {level} | [[{concept_title}]] | captured | {url} |")
 
     write(canon_dir / "_index.md", canon_source_index(index_rows))
+    if not sync_repo_canon:
+        src_hub = vault / "wiki" / "sources" / "_index.md"
+        if src_hub.is_file():
+            ht = src_hub.read_text(encoding="utf-8")
+            link = "[[wiki/sources/canon/_index|Captured Sources Index]]"
+            if link not in ht:
+                src_hub.write_text(ht.rstrip() + "\n- " + link + "\n", encoding="utf-8")
     return len(real_sources)
 
 

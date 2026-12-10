@@ -6,7 +6,7 @@ status: "active"
 created: "2026-12-10"
 updated: "2026-12-10"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/concept"
   - "confidence/practitioner"
 confidence: "practitioner"
@@ -21,7 +21,6 @@ source_urls:
   - "https://developers.openai.com/api/docs/guides/structured-outputs.md"
   - "https://developers.openai.com/api/docs/guides/evaluation-best-practices.md"
   - "https://learn.chatgpt.com/docs/prompting.md"
-  - "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview"
   - "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview"
   - "https://platform.claude.com/docs/en/build-with-claude/extended-thinking"
 ---
@@ -72,11 +71,6 @@ Verified claims extracted from https://developers.openai.com/api/docs/guides/pro
 - The Codex IDE extension automatically includes open files as context, whereas in the CLI users should mention paths explicitly or attach files using /mention and @ path autocomplete. (src-12, https://learn.chatgpt.com/docs/prompting.md)
 - Codex executes local commands inside a sandbox that restricts file and network access, and follows the user's approval policy before crossing that boundary. (src-12, https://learn.chatgpt.com/docs/prompting.md)
 - When prompting Codex to fix a bug, providing reproduction steps and constraints matters more than giving a high-level description. (src-12, https://learn.chatgpt.com/docs/prompting.md)
-- Not every success criterion or failing evaluation is best solved by prompt engineering, as latency and cost can sometimes be improved more easily by choosing a different model. (src-13, https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)
-- The Prompting best practices reference covers all prompting techniques, including clarity, examples, XML structuring, role prompting, thinking, and prompt chaining. (src-13, https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)
-- Users who do not have a first draft prompt can generate one using the metaprompt recipe from the Claude Cookbook. (src-13, https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)
-- The prompt engineering guide focuses on success criteria that are controllable through prompt engineering. (src-13, https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)
-- The GitHub prompting tutorial was written for Claude 3 models, so users should follow Prompting best practices where the two differ. (src-13, https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)
 - Tool use, also called function calling, allows Claude to call functions defined by the developer or provided by Anthropic. (src-14, https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
 - To have Claude call a user-defined function, pass a tool with an input_schema and execute the call when Claude returns a tool_use block. (src-14, https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
 - Client tools, which include user-defined tools and tools with Anthropic-defined schemas such as bash and text_editor, run in the user's application. (src-14, https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
@@ -101,7 +95,6 @@ Verified claims extracted from https://developers.openai.com/api/docs/guides/pro
 - `src-10` (official): https://developers.openai.com/api/docs/guides/structured-outputs.md (https://developers.openai.com/api/docs/guides/structured-outputs.md, retrieved 2026-12-10, sha256 `c602eab36b0b`)
 - `src-11` (official): https://developers.openai.com/api/docs/guides/evaluation-best-practices.md (https://developers.openai.com/api/docs/guides/evaluation-best-practices.md, retrieved 2026-12-10, sha256 `443b88934026`)
 - `src-12` (practitioner): https://learn.chatgpt.com/docs/prompting.md (https://learn.chatgpt.com/docs/prompting.md, retrieved 2026-12-10, sha256 `aa8ad7c7b3c5`)
-- `src-13` (official): Prompt engineering overview - Claude Platform Docs (https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview, retrieved 2026-12-10, sha256 `1fecafa5c34a`)
 - `src-14` (official): Tool use with Claude - Claude Platform Docs (https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview, retrieved 2026-12-10, sha256 `635cdf44fe41`)
 - `src-15` (official): Extended thinking - Claude Platform Docs (https://platform.claude.com/docs/en/build-with-claude/extended-thinking, retrieved 2026-12-10, sha256 `5c627282e3b7`)
 

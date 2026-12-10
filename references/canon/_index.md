@@ -1,27 +1,17 @@
----
-type: "reference"
-title: "Canon Reference Layer"
-created: "2026-12-10"
-updated: "2026-12-10"
-status: "active"
----
+# Authoritative Canon Index
 
-# Canon Reference Layer
+Updated: 2026-12-10.
 
-Purpose: hold authoritative works, standards, docs, APIs, and methods for Cross-model prompt engineering, system instructions, structured outputs, tool use, and evaluation workflows for Anthropic Claude, Google Gemini, and OpenAI Codex as distilled evidence files.
+Three vendor prompting canons distilled from 19 unique vendor and specification documents across Anthropic Claude, Google Gemini, OpenAI / Codex, and AGENTS.md. Every canon entry is folded into `assets/template-brain/wiki/concepts/` with dated source URLs, ledger claim IDs, short attributed quotes, practical application rules, and explicit caveats.
 
-Confidence tags follow `references/CONFIDENCE_TAGS.md`: evidence-based, practitioner, contested, and folklore. A bestseller, popularity, or repeated advice is not evidence.
-
-## Method
-
-One canon file exists per seeded target under `references/canon/NNN-short-title.md`. Each file carries a one-line ledger, a source capture contract, an evidence caveat, and a concept fold target. The operator later replaces seed language with dated evidence from official, primary, vendor, regulator, standards-body, or API sources.
-
-Canon is folded into `assets/template-brain/wiki/concepts/` so it becomes navigable operating memory rather than an isolated bibliography.
-
-## Seed Ledger
-
-| # | Target | Confidence | Fold | Status |
+| # | Canon Entry | Confidence | Wiki Fold | Status |
 |---|---|---|---|---|
-| 001 | [Method Canon 001](001-method-canon-001.md) | practitioner | [[Canon Method 001]] | seed |
-| 002 | [Method Canon 002](002-method-canon-002.md) | practitioner | [[Canon Method 002]] | seed |
-| 003 | [Method Canon 003](003-method-canon-003.md) | practitioner | [[Canon Method 003]] | seed |
+| 001 | [Anthropic Claude Prompting Canon](001-anthropic-claude-prompting-canon.md) | evidence-based | [[Anthropic Claude Prompting Canon]] | active |
+| 002 | [Google Gemini Prompting Canon](002-google-gemini-prompting-canon.md) | evidence-based | [[Google Gemini Prompting Canon]] | active |
+| 003 | [OpenAI and Codex Prompting Canon](003-openai-and-codex-prompting-canon.md) | evidence-based | [[OpenAI and Codex Prompting Canon]] | active |
+
+## Governance
+
+- Every canon claim links back to a row in `references/claim-ledger.md` and a dated URL + SHA-256 in `references/source-ledger.json`.
+- Conflicts between vendor recommendations are preserved explicitly rather than averaged out.
+- Re-verify all three canon entries on or before 2027-01-09.

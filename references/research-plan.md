@@ -35,4 +35,4 @@ Status: required before researched or market-ready maturity.
 
 ## Completion Gate
 
-Replace this plan with dated source evidence before calling this brain researched.
+Completed initial source capture on 2026-12-10 (19 unique vendor and spec sources verified with SHA-256 digests in `references/source-ledger.json`, 119 rows in `references/claim-ledger.md`, and `assets/template-brain/wiki/sources/research-pack-2026-12-10.md`; full captures stored privately outside this public repo per `PUBLISHING_NOTICE.md`; next refresh due 2027-01-09).

@@ -2,11 +2,11 @@
 type: "meta"
 title: "Corpus Scope Policy"
 domain: "Cross-model prompt engineering, system instructions, structured outputs, tool use, and evaluation workflows for Anthropic Claude, Google Gemini, and OpenAI Codex"
-status: "seed"
-created: "2026-05-16"
-updated: "2026-05-16"
+status: "active"
+created: "2026-12-10"
+updated: "2026-12-10"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/meta"
   - "confidence/practitioner"
 confidence: "practitioner"
@@ -29,7 +29,7 @@ Corpus scope rule: each corpus note states harness, date, source, and non-scope.
 
 ## Operating Contract
 
-- Operator: fill domain-specific examples only after source intake.
+- Domain scope: 19 official vendor and specification sources across Anthropic Claude, Google Gemini, OpenAI / Codex, and AGENTS.md; third-party blog posts without official confirmation stay out of canon.
 - Keep claims advisory until the claim ledger and source ledger support them.
 - Cite source notes, raw hashes, or official URLs for domain claims.
 

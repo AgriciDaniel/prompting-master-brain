@@ -20,7 +20,7 @@ Verified source inventory updated 2026-12-10.
 
 | ID | Title | Type | URL | Retrieved | Verified Claims | SHA-256 |
 |---|---|---|---|---:|---:|---|
-| src-01 | https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview.md | official | https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview.md | 2026-12-10 | 4 | `0dcdf2155778c9ac` |
+| src-01 | https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview.md | official | https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview.md | 2026-12-10 | 6 | `0dcdf2155778c9ac` |
 | src-02 | https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices.md | official | https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices.md | 2026-12-10 | 8 | `ac9ff0ed1a3c35ce` |
 | src-03 | https://platform.claude.com/docs/en/test-and-evaluate/develop-tests.md | official | https://platform.claude.com/docs/en/test-and-evaluate/develop-tests.md | 2026-12-10 | 8 | `2d12346e7cdccb04` |
 | src-04 | https://aistudio.google.com/docs/prompting-strategies.md | practitioner | https://aistudio.google.com/docs/prompting-strategies.md | 2026-12-10 | 8 | `c954cedb1648f9a5` |
@@ -32,7 +32,6 @@ Verified source inventory updated 2026-12-10.
 | src-10 | https://developers.openai.com/api/docs/guides/structured-outputs.md | official | https://developers.openai.com/api/docs/guides/structured-outputs.md | 2026-12-10 | 8 | `c602eab36b0bb5aa` |
 | src-11 | https://developers.openai.com/api/docs/guides/evaluation-best-practices.md | official | https://developers.openai.com/api/docs/guides/evaluation-best-practices.md | 2026-12-10 | 8 | `443b889340266111` |
 | src-12 | https://learn.chatgpt.com/docs/prompting.md | practitioner | https://learn.chatgpt.com/docs/prompting.md | 2026-12-10 | 8 | `aa8ad7c7b3c5ca9f` |
-| src-13 | Prompt engineering overview - Claude Platform Docs | official | https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview | 2026-12-10 | 5 | `1fecafa5c34a1067` |
 | src-14 | Tool use with Claude - Claude Platform Docs | official | https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview | 2026-12-10 | 8 | `635cdf44fe419499` |
 | src-15 | Extended thinking - Claude Platform Docs | official | https://platform.claude.com/docs/en/build-with-claude/extended-thinking | 2026-12-10 | 8 | `5c627282e3b7557b` |
 | src-18 | Manage Claude's memory - Claude Code Docs | official | https://code.claude.com/docs/en/memory.md | 2026-12-10 | 2 | `1904f68379976bca` |
@@ -47,6 +46,8 @@ Verified source inventory updated 2026-12-10.
 - [src-01] Not every success criterion or failing evaluation is best solved by prompt engineering; for example, latency and cost can sometimes be improved more easily by choosing a different model. (https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview.md)
 - [src-01] Anthropic's Prompting best practices documentation covers prompting techniques including clarity, examples, XML structuring, role prompting, thinking, and prompt chaining. (https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview.md)
 - [src-01] The GitHub interactive prompting tutorial was written for Claude 3 models, so users should follow Prompting best practices where the two differ. (https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview.md)
+- [src-01] Users who do not have a first draft prompt can generate one using the metaprompt recipe from the Claude Cookbook. (https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview.md)
+- [src-01] The prompt engineering guide focuses on success criteria that are controllable through prompt engineering. (https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview.md)
 - [src-02] General prompting techniques apply to current Claude models unless a technique explicitly names a specific model. (https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices.md)
 - [src-02] Techniques that name a specific model should be treated as measured on that model and tested against your own evaluations before applying them to another model. (https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices.md)
 - [src-02] When you want Claude to do more than a task strictly requires, you should explicitly request it instead of relying on the model to infer it from vague prompts. (https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices.md)
@@ -135,11 +136,6 @@ Verified source inventory updated 2026-12-10.
 - [src-12] The Codex IDE extension automatically includes open files as context, whereas in the CLI users should mention paths explicitly or attach files using /mention and @ path autocomplete. (https://learn.chatgpt.com/docs/prompting.md)
 - [src-12] Codex executes local commands inside a sandbox that restricts file and network access, and follows the user's approval policy before crossing that boundary. (https://learn.chatgpt.com/docs/prompting.md)
 - [src-12] When prompting Codex to fix a bug, providing reproduction steps and constraints matters more than giving a high-level description. (https://learn.chatgpt.com/docs/prompting.md)
-- [src-13] Not every success criterion or failing evaluation is best solved by prompt engineering, as latency and cost can sometimes be improved more easily by choosing a different model. (https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)
-- [src-13] The Prompting best practices reference covers all prompting techniques, including clarity, examples, XML structuring, role prompting, thinking, and prompt chaining. (https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)
-- [src-13] Users who do not have a first draft prompt can generate one using the metaprompt recipe from the Claude Cookbook. (https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)
-- [src-13] The prompt engineering guide focuses on success criteria that are controllable through prompt engineering. (https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)
-- [src-13] The GitHub prompting tutorial was written for Claude 3 models, so users should follow Prompting best practices where the two differ. (https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)
 - [src-14] Tool use, also called function calling, allows Claude to call functions defined by the developer or provided by Anthropic. (https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
 - [src-14] To have Claude call a user-defined function, pass a tool with an input_schema and execute the call when Claude returns a tool_use block. (https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
 - [src-14] Client tools, which include user-defined tools and tools with Anthropic-defined schemas such as bash and text_editor, run in the user's application. (https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)

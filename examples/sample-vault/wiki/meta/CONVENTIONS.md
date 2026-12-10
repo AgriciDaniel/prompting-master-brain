@@ -3,10 +3,10 @@ type: "meta"
 title: "CONVENTIONS"
 domain: "Cross-model prompt engineering, system instructions, structured outputs, tool use, and evaluation workflows for Anthropic Claude, Google Gemini, and OpenAI Codex"
 status: "evergreen"
-created: "2026-05-16"
-updated: "2026-05-16"
+created: "2026-12-10"
+updated: "2026-12-10"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/meta"
   - "confidence/practitioner"
 confidence: "practitioner"
@@ -39,7 +39,7 @@ Use flat YAML. Required fields for wiki notes: type, title, domain, status, crea
 
 Tags are quoted YAML list items written without the leading `#` (`"type/concept"`, not `"#type/concept"`). Each note has exactly one domain tag, one type tag, and one confidence tag. In search and graph queries they read as:
 
-- `#domain/cross-model-prompt-engineering-system-instructions-structured-ou`
+- `#domain/prompt-engineering`
 - `#type/<type>`
 - `#confidence/evidence-based`, `#confidence/practitioner`, `#confidence/contested`, or `#confidence/folklore`
 

@@ -7,19 +7,19 @@ status: "active"
 created: "2026-05-16"
 updated: "2026-05-16"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/canon"
   - "confidence/evidence-based"
 confidence: "evidence-based"
 related:
-  - "[[Claude Evaluation and Testing Guide]]"
+  - "[[Anthropic Claude Prompting Canon]]"
 source_urls:
   - "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests.md"
 ---
 
 # 003. Claude Evaluation and Testing Guide
 
-Ledger: 003 | source: Claude Evaluation and Testing Guide | confidence: evidence-based | fold: [[Claude Evaluation and Testing Guide]] | status: captured.
+Ledger: 003 | source: Claude Evaluation and Testing Guide | confidence: evidence-based | fold: [[Anthropic Claude Prompting Canon]] | status: captured.
 
 ## What It Says
 
@@ -38,6 +38,6 @@ Source: [Claude Evaluation and Testing Guide](https://platform.claude.com/docs/e
 
 ## Brain Hooks
 
-- Folded concept: [[Claude Evaluation and Testing Guide]]
+- Folded concept: [[Anthropic Claude Prompting Canon]]
 - Source ledger: `references/source-ledger.json`
 - Verification path: [[Claim Verification Flow]]

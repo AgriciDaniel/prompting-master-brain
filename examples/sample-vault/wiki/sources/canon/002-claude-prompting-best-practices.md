@@ -7,19 +7,19 @@ status: "active"
 created: "2026-05-16"
 updated: "2026-05-16"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/canon"
   - "confidence/evidence-based"
 confidence: "evidence-based"
 related:
-  - "[[Claude Prompting Best Practices]]"
+  - "[[Anthropic Claude Prompting Canon]]"
 source_urls:
   - "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices.md"
 ---
 
 # 002. Claude Prompting Best Practices
 
-Ledger: 002 | source: Claude Prompting Best Practices | confidence: evidence-based | fold: [[Claude Prompting Best Practices]] | status: captured.
+Ledger: 002 | source: Claude Prompting Best Practices | confidence: evidence-based | fold: [[Anthropic Claude Prompting Canon]] | status: captured.
 
 ## What It Says
 
@@ -38,6 +38,6 @@ Source: [Claude Prompting Best Practices](https://platform.claude.com/docs/en/bu
 
 ## Brain Hooks
 
-- Folded concept: [[Claude Prompting Best Practices]]
+- Folded concept: [[Anthropic Claude Prompting Canon]]
 - Source ledger: `references/source-ledger.json`
 - Verification path: [[Claim Verification Flow]]

@@ -7,7 +7,7 @@
   "showOrphans": true,
   "colorGroups": [
     {
-      "query": "tag:#domain/cross-model-prompt-engineering-system-instructions-structured-ou",
+      "query": "tag:#domain/prompt-engineering",
       "color": {
         "a": 1,
         "rgb": 743376

@@ -2,11 +2,11 @@
 type: "meta"
 title: "Memory Governance Policy"
 domain: "Cross-model prompt engineering, system instructions, structured outputs, tool use, and evaluation workflows for Anthropic Claude, Google Gemini, and OpenAI Codex"
-status: "seed"
-created: "{{date}}"
-updated: "{{date}}"
+status: "active"
+created: "2026-12-10"
+updated: "2026-12-10"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/meta"
   - "confidence/practitioner"
 confidence: "practitioner"
@@ -29,7 +29,7 @@ Memory governance rule: write, store, retrieve, execute, share, forget, rollback
 
 ## Operating Contract
 
-- Operator: fill domain-specific examples only after source intake.
+- Domain cadence: Promote verified vendor updates from `references/source-ledger.json` into the 3 vendor canons and 5 deliverables, logging each release pass in [[Log]] and refreshing by 2027-01-09.
 - Keep claims advisory until the claim ledger and source ledger support them.
 - Cite source notes, raw hashes, or official URLs for domain claims.
 

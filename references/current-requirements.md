@@ -23,7 +23,6 @@ monthly and on major Claude, Gemini, or OpenAI Codex model releases
 | src-10 | https://developers.openai.com/api/docs/guides/structured-outputs.md | official | https://developers.openai.com/api/docs/guides/structured-outputs.md | 2026-12-10 | 2027-01-09 | `c602eab36b0b` |
 | src-11 | https://developers.openai.com/api/docs/guides/evaluation-best-practices.md | official | https://developers.openai.com/api/docs/guides/evaluation-best-practices.md | 2026-12-10 | 2027-01-09 | `443b88934026` |
 | src-12 | https://learn.chatgpt.com/docs/prompting.md | practitioner | https://learn.chatgpt.com/docs/prompting.md | 2026-12-10 | 2027-01-09 | `aa8ad7c7b3c5` |
-| src-13 | Prompt engineering overview - Claude Platform Docs | official | https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview | 2026-12-10 | 2027-01-09 | `1fecafa5c34a` |
 | src-14 | Tool use with Claude - Claude Platform Docs | official | https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview | 2026-12-10 | 2027-01-09 | `635cdf44fe41` |
 | src-15 | Extended thinking - Claude Platform Docs | official | https://platform.claude.com/docs/en/build-with-claude/extended-thinking | 2026-12-10 | 2027-01-09 | `5c627282e3b7` |
 | src-18 | Manage Claude's memory - Claude Code Docs | official | https://code.claude.com/docs/en/memory.md | 2026-12-10 | 2027-01-09 | `1904f6837997` |

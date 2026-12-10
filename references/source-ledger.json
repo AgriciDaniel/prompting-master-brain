@@ -38,14 +38,18 @@
         "Before starting prompt engineering, Anthropic's guide assumes you have a clear definition of success criteria for your use case, ways to empirically test against those criteria, and a first draft prompt to improve.",
         "Not every success criterion or failing evaluation is best solved by prompt engineering; for example, latency and cost can sometimes be improved more easily by choosing a different model.",
         "Anthropic's Prompting best practices documentation covers prompting techniques including clarity, examples, XML structuring, role prompting, thinking, and prompt chaining.",
-        "The GitHub interactive prompting tutorial was written for Claude 3 models, so users should follow Prompting best practices where the two differ."
+        "The GitHub interactive prompting tutorial was written for Claude 3 models, so users should follow Prompting best practices where the two differ.",
+        "Users who do not have a first draft prompt can generate one using the metaprompt recipe from the Claude Cookbook.",
+        "The prompt engineering guide focuses on success criteria that are controllable through prompt engineering."
       ],
       "quote": "This guide assumes that you have:\n\n1. A clear definition of the success criteria for your use case\n2. Some ways to empirically test against those criteria\n3. A first draft prompt you want to improve",
       "quotes": [
         "This guide assumes that you have:\n\n1. A clear definition of the success criteria for your use case\n2. Some ways to empirically test against those criteria\n3. A first draft prompt you want to improve",
         "Not every success criterion or failing eval is best solved by prompt engineering. For example, you can sometimes improve latency and cost more easily by choosing a different model.",
         "All prompting techniques (from clarity and examples to XML structuring, role prompting, thinking, and prompt chaining) are covered in [Prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices).",
-        "It was written for Claude 3 models, so follow Prompting best practices where the two differ."
+        "It was written for Claude 3 models, so follow Prompting best practices where the two differ.",
+        "Don't have a first draft prompt? Generate one with the metaprompt recipe from the Claude Cookbook.",
+        "This guide focuses on success criteria that are controllable through prompt engineering."
       ],
       "sha256": "0dcdf2155778c9ace8ab0f2db4a9515c0a0df9b04ee32f82108cd93a6b42e318"
     },
@@ -422,34 +426,6 @@
         "Supplied by you: the repro steps and constraints (these matter more than a high-level description)."
       ],
       "sha256": "aa8ad7c7b3c5ca9f51d72145bf32b3a3f2e24ecae36b169956c7014071cf5acd"
-    },
-    {
-      "id": "src-13",
-      "title": "Prompt engineering overview - Claude Platform Docs",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
-      "source_type": "official",
-      "model_source_type": "official",
-      "type_reason": "official_domain:platform.claude.com",
-      "authorship": "automated",
-      "retrieved": "2026-12-10",
-      "refresh_due": "2027-01-09",
-      "confidence": "evidence-based",
-      "claims": [
-        "Not every success criterion or failing evaluation is best solved by prompt engineering, as latency and cost can sometimes be improved more easily by choosing a different model.",
-        "The Prompting best practices reference covers all prompting techniques, including clarity, examples, XML structuring, role prompting, thinking, and prompt chaining.",
-        "Users who do not have a first draft prompt can generate one using the metaprompt recipe from the Claude Cookbook.",
-        "The prompt engineering guide focuses on success criteria that are controllable through prompt engineering.",
-        "The GitHub prompting tutorial was written for Claude 3 models, so users should follow Prompting best practices where the two differ."
-      ],
-      "quote": "Not every success criterion or failing eval is best solved by prompt engineering. For example, you can sometimes improve latency and cost more easily by choosing a different model.",
-      "quotes": [
-        "Not every success criterion or failing eval is best solved by prompt engineering. For example, you can sometimes improve latency and cost more easily by choosing a different model.",
-        "All prompting techniques (from clarity and examples to XML structuring, role prompting, thinking, and prompt chaining) are covered in Prompting best practices.",
-        "Don’t have a first draft prompt? Generate one with the metaprompt recipe from the Claude Cookbook.",
-        "This guide focuses on success criteria that are controllable through prompt engineering.",
-        "It was written for Claude 3 models, so follow Prompting best practices where the two differ."
-      ],
-      "sha256": "1fecafa5c34a10678a0c3c7a8937b1fab7feeb3ae8031c41a25896a56398a4e1"
     },
     {
       "id": "src-14",

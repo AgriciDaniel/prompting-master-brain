@@ -1,25 +1,25 @@
 ---
 generated_by: "brainstein"
 type: "canon"
-title: "017. Best Practices for Claude Code - Claude Code Docs"
+title: "016. Best Practices for Claude Code - Claude Code Docs"
 domain: "Cross-model prompt engineering, system instructions, structured outputs, tool use, and evaluation workflows for Anthropic Claude, Google Gemini, and OpenAI Codex"
 status: "active"
 created: "2026-05-16"
 updated: "2026-05-16"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/canon"
   - "confidence/evidence-based"
 confidence: "evidence-based"
 related:
-  - "[[Best Practices for Claude Code - Claude Code Docs]]"
+  - "[[Anthropic Claude Prompting Canon]]"
 source_urls:
   - "https://code.claude.com/docs/en/best-practices.md"
 ---
 
-# 017. Best Practices for Claude Code - Claude Code Docs
+# 016. Best Practices for Claude Code - Claude Code Docs
 
-Ledger: 017 | source: Best Practices for Claude Code - Claude Code Docs | confidence: evidence-based | fold: [[Best Practices for Claude Code - Claude Code Docs]] | status: captured.
+Ledger: 016 | source: Best Practices for Claude Code - Claude Code Docs | confidence: evidence-based | fold: [[Anthropic Claude Prompting Canon]] | status: captured.
 
 ## What It Says
 
@@ -32,6 +32,6 @@ Source: [Best Practices for Claude Code - Claude Code Docs](https://code.claude.
 
 ## Brain Hooks
 
-- Folded concept: [[Best Practices for Claude Code - Claude Code Docs]]
+- Folded concept: [[Anthropic Claude Prompting Canon]]
 - Source ledger: `references/source-ledger.json`
 - Verification path: [[Claim Verification Flow]]

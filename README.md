@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-black" alt="MIT License"/></a>
-  <img src="https://img.shields.io/badge/sources-20%20official%20docs-black" alt="20 official sources"/>
+  <img src="https://img.shields.io/badge/sources-19%20vendor%20sources-black" alt="19 vendor and spec sources"/>
   <img src="https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Gemini%20CLI-black" alt="Works with Claude Code, Codex and Gemini CLI"/>
   <img src="https://img.shields.io/badge/Obsidian-vault-7C3AED" alt="Obsidian vault"/>
 </p>
@@ -18,14 +18,14 @@
 - **Fix prompts that misbehave** with before and after examples.
 - **Prove a prompt works** with a simple scoring rubric.
 
-Every claim links to an official source, dated. Where the docs say nothing, the brain says "gap" instead of guessing.
+Every claim links to a dated vendor doc or spec. Where the docs say nothing, the brain says "gap" instead of guessing.
 
 ## How it works
 
-20 official prompting guides go in. Five plain-language guides come out. Every line below is a real citation from a doc to the guide that uses it.
+19 vendor prompting guides and specs go in (12 official docs, 5 vendor practitioner guides, 2 supporting specs). Five plain-language guides come out. Every line below is a real citation from a doc to the guide that uses it.
 
 <p align="center">
-  <img src="assets/images/how-it-works.svg" alt="How it works: 20 official docs from Anthropic, OpenAI, Google and the AGENTS.md spec feed 5 guides (comparison matrix, pattern playbooks, migration checklists, debugging fixes, eval rubric). Each line is a real citation." width="100%"/>
+  <img src="assets/images/how-it-works.svg" alt="How it works: 19 vendor docs and specs (12 official docs, 5 vendor practitioner guides, 2 supporting specs) from Anthropic, OpenAI, Google and the AGENTS.md spec feed 5 guides (comparison matrix, pattern playbooks, migration checklists, debugging fixes, eval rubric). Each line is a real citation." width="100%"/>
 </p>
 
 ## What's inside
@@ -38,7 +38,7 @@ Every claim links to an official source, dated. Where the docs say nothing, the 
 | [Prompt Debugging and Anti-Patterns](assets/template-brain/wiki/deliverables/Prompt%20Debugging%20and%20Anti-Patterns.md) | Find why a prompt fails and fix it, with 12 before and after rewrites |
 | [Prompt Evaluation Rubric](assets/template-brain/wiki/deliverables/Prompt%20Evaluation%20Rubric.md) | Score a prompt out of 20 and decide if it is ready to ship |
 
-Behind these guides sit concept notes for each vendor and a ledger of 20 official sources in [`references/source-ledger.json`](references/source-ledger.json).
+Behind these guides sit concept notes for each vendor and a ledger of 19 unique vendor and spec sources (12 official docs, 5 vendor practitioner guides, 2 supporting specs) in [`references/source-ledger.json`](references/source-ledger.json).
 
 ## Quick start
 
@@ -177,7 +177,7 @@ Why: OpenAI's Codex guide says repro steps and constraints matter more than a va
 
 ## Can I trust it?
 
-- **Official sources only.** 20 guides from Anthropic, Google and OpenAI, each with a retrieval date and checksum.
+- **Primary vendor sources only.** 19 dated vendor docs and specs (12 official docs, 5 vendor practitioner guides, 2 supporting specs) from Anthropic, Google, OpenAI and AGENTS.md, each with a retrieval date and SHA-256 checksum.
 - **Gaps are marked.** If no official doc covers something, the matrix says "Gap" rather than inventing an answer.
 - **Dated.** Sources were retrieved on 2026-12-10. AI models change fast, so the brain is meant to be refreshed monthly and after major model releases.
 - **Read-only.** It gives advice. It never changes your accounts, files or prompts on its own.
@@ -230,7 +230,7 @@ prompting-master-brain next --vault ~/prompting-master-brain-vaults/acme
 python3 -m compileall scripts prompting_master_brain tests
 python3 tests/test_pipeline.py
 python3 scripts/audit_brain.py --require market-ready
-python3 scripts/package_release.py --version 0.1.0
+python3 scripts/package_release.py --version 0.2.0
 ```
 
 Release packaging scans for secrets, local paths, symlinks and unsafe ZIP entries before writing `dist/RELEASE_MANIFEST.json` and `dist/SHA256SUMS`. See [`docs/OPERATOR_KIT.md`](docs/OPERATOR_KIT.md) and [`docs/PRODUCT_BOUNDARIES.md`](docs/PRODUCT_BOUNDARIES.md) for the full operating model.
@@ -240,6 +240,11 @@ Release packaging scans for secrets, local paths, symlinks and unsafe ZIP entrie
 ## Contributing
 
 Found a newer official doc, or a claim that changed? Open an issue or pull request with the source link. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Maturity and MCP Access
+
+- **Maturity**: `market-ready` (100/100 `brainstein audit`, 51/51 `SSS+` `brainstein audit-brain`, 19 vendor and spec sources (12 official docs, 5 vendor practitioner guides, 2 supporting specs) retrieved 2026-12-10, 119 claim-ledger rows, 0 open blockers; the 12 domain declarative evals in `tests/eval_suite.json` are currently `automated` and pending human review).
+- **Read-only MCP 2.0 server**: Connect any MCP client (Claude Code, Codex, Antigravity) to `scripts/brain_mcp_server.py` (5 read-only tools plus skills and resources). Setup snippets live in [`references/mcp-connect.md`](references/mcp-connect.md).
 
 ## License
 

@@ -2,11 +2,11 @@
 type: "meta"
 title: "Uncertainty Eval Policy"
 domain: "Cross-model prompt engineering, system instructions, structured outputs, tool use, and evaluation workflows for Anthropic Claude, Google Gemini, and OpenAI Codex"
-status: "seed"
-created: "2026-05-16"
-updated: "2026-05-16"
+status: "active"
+created: "2026-12-10"
+updated: "2026-12-10"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/meta"
   - "confidence/practitioner"
 confidence: "practitioner"
@@ -29,7 +29,7 @@ Uncertainty eval rule: reward no data; penalize confident unsupported answers. E
 
 ## Operating Contract
 
-- Operator: fill domain-specific examples only after source intake.
+- Domain example: Cross-vendor reasoning equivalence and uncaptured OpenAI caching TTLs remain open in [[Cross-Vendor Reasoning Effort Parity Gap]] and [[Prompt Caching Cross-Provider Portability Gap]] so agents answer 'gap' instead of guessing.
 - Keep claims advisory until the claim ledger and source ledger support them.
 - Cite source notes, raw hashes, or official URLs for domain claims.
 

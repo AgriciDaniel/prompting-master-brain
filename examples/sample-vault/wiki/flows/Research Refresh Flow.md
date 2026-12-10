@@ -2,11 +2,11 @@
 type: "flow"
 title: "Research Refresh Flow"
 domain: "Cross-model prompt engineering, system instructions, structured outputs, tool use, and evaluation workflows for Anthropic Claude, Google Gemini, and OpenAI Codex"
-status: "seed"
-created: "2026-05-16"
-updated: "2026-05-16"
+status: "active"
+created: "2026-12-10"
+updated: "2026-12-10"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/flow"
   - "confidence/practitioner"
 confidence: "practitioner"
@@ -24,7 +24,7 @@ Confidence tag: practitioner.
 
 ## Trigger
 
-A tracked source passes its refresh_due date or an upstream policy changes.
+Any of the 19 tracked Anthropic, Google, OpenAI, or AGENTS.md sources passes its `refresh_due` date (2027-01-09) or a vendor ships a new model prompting guide.
 
 ## Prerequisites
 

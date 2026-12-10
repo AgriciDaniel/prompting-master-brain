@@ -3,10 +3,10 @@ type: "meta"
 title: "Tag Taxonomy"
 domain: "Cross-model prompt engineering, system instructions, structured outputs, tool use, and evaluation workflows for Anthropic Claude, Google Gemini, and OpenAI Codex"
 status: "evergreen"
-created: "{{date}}"
-updated: "{{date}}"
+created: "2026-12-10"
+updated: "2026-12-10"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/meta"
   - "confidence/practitioner"
 confidence: "practitioner"
@@ -29,7 +29,7 @@ In frontmatter, list tags without the leading `#` (for example `type/concept`), 
 
 ## Domain tags
 
-- `#domain/cross-model-prompt-engineering-system-instructions-structured-ou` for Cross-model prompt engineering, system instructions, structured outputs, tool use, and evaluation workflows for Anthropic Claude, Google Gemini, and OpenAI Codex notes. This tag drives the primary graph color group in `.obsidian/graph.json`.
+- `#domain/prompt-engineering` for Cross-model prompt engineering, system instructions, structured outputs, tool use, and evaluation workflows for Anthropic Claude, Google Gemini, and OpenAI Codex notes. This tag drives the primary graph color group in `.obsidian/graph.json`.
 
 If a generated brain later adds a real subdomain, add the new `#domain/<subdomain>` tag here first, then add graph color coverage, then update the affected notes.
 

@@ -2,11 +2,11 @@
 type: "meta"
 title: "Answer Engine Citability Policy"
 domain: "Cross-model prompt engineering, system instructions, structured outputs, tool use, and evaluation workflows for Anthropic Claude, Google Gemini, and OpenAI Codex"
-status: "seed"
-created: "2026-05-16"
-updated: "2026-05-16"
+status: "active"
+created: "2026-12-10"
+updated: "2026-12-10"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/meta"
   - "confidence/practitioner"
 confidence: "practitioner"
@@ -29,7 +29,7 @@ Answer-engine policy: useful crawlable primary-source passages, no GEO hacks. Pu
 
 ## Operating Contract
 
-- Operator: fill domain-specific examples only after source intake.
+- Domain example: Every cross-model recommendation in [[Cross-Model Prompting Matrix]] cites a dated vendor source ID (`src-01` through `src-23`) and ledger row (`C001` through `C119`).
 - Keep claims advisory until the claim ledger and source ledger support them.
 - Cite source notes, raw hashes, or official URLs for domain claims.
 

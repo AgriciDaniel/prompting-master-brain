@@ -2,11 +2,11 @@
 type: "flow"
 title: "Claim Verification Flow"
 domain: "Cross-model prompt engineering, system instructions, structured outputs, tool use, and evaluation workflows for Anthropic Claude, Google Gemini, and OpenAI Codex"
-status: "seed"
-created: "{{date}}"
-updated: "{{date}}"
+status: "active"
+created: "2026-12-10"
+updated: "2026-12-10"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/flow"
   - "confidence/practitioner"
 confidence: "practitioner"
@@ -24,7 +24,7 @@ Confidence tag: practitioner.
 
 ## Trigger
 
-A note, deliverable, report, or answer contains a claim that could affect a decision.
+A prompting canon rule, cross-model migration step, or deliverable claim (for example Claude `cache_control` prefix order, Gemini 4 implicit caching thresholds, or OpenAI `reasoning.effort` floors) must be verified before publication.
 
 ## Prerequisites
 

@@ -6,7 +6,7 @@ status: "active"
 created: "2026-05-16"
 updated: "2026-05-16"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/source"
   - "confidence/practitioner"
 confidence: "practitioner"

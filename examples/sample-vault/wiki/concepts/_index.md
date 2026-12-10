@@ -3,10 +3,10 @@ type: "hub"
 title: "Concepts Hub"
 domain: "Cross-model prompt engineering, system instructions, structured outputs, tool use, and evaluation workflows for Anthropic Claude, Google Gemini, and OpenAI Codex"
 status: "active"
-created: "2026-05-16"
-updated: "2026-05-16"
+created: "2026-12-10"
+updated: "2026-12-10"
 tags:
-  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "domain/prompt-engineering"
   - "type/hub"
   - "confidence/practitioner"
 confidence: "practitioner"
@@ -99,3 +99,9 @@ Add generated notes here and keep this hub linked both ways.
 - [[CONVENTIONS]] because it owns the required note contract.
 - [[Tag Taxonomy]] because graph colors and Bases views depend on tags.
 - [[Claim Verification Flow]] because unsupported claims should become gaps, questions, or experiments.
+
+## Active Notes
+
+- [[Anthropic Claude Prompting Canon]]
+- [[Google Gemini Prompting Canon]]
+- [[OpenAI and Codex Prompting Canon]]
