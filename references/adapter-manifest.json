@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "status": "scaffold",
+  "domain": "Cross-model prompt engineering, system instructions, structured outputs, tool use, and evaluation workflows for Anthropic Claude, Google Gemini, and OpenAI Codex",
+  "generic_only": true,
+  "raw_input_types": [
+    "Existing system prompts, prompt templates, and CLAUDE.md or AGENTS.md instruction files",
+    "Failed model transcripts, tool-call traces, and structured output validation errors",
+    "Evaluation datasets, golden test cases, and cross-model comparison scorecards"
+  ],
+  "rules": {
+    "domain_adapted_requires": [
+      "one real domain importer or ingestion path",
+      "one domain-specific synthesis module",
+      "one report renderer",
+      "one fixture per supported input type",
+      "tests for importer, synthesis, rendering, malformed input, and missing credentials"
+    ]
+  },
+  "input_schemas": [],
+  "importers": [],
+  "synthesis_modules": [],
+  "report_renderers": [],
+  "fixtures": [],
+  "tests": []
+}

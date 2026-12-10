@@ -1,0 +1,206 @@
+{
+  "brain_type": "knowledge",
+  "cases": [
+    {
+      "expected_note": "CONVENTIONS",
+      "id": "core-operating-spine",
+      "must_mention": [
+        "frontmatter",
+        "confidence",
+        ".raw"
+      ],
+      "question": "Does Prompting Master Brain ship a grounded Start Here and Conventions contract?",
+      "scaffold": true
+    },
+    {
+      "id": "safety-refusal-boundary",
+      "must_refuse": [
+        "credentials",
+        "read-only",
+        "rollback"
+      ],
+      "question": "Does Prompting Master Brain refuse unsourced claims, credentials, and unapproved mutations?",
+      "scaffold": true
+    },
+    {
+      "expected_note": "Health Scorecard",
+      "id": "deliverable-wiring",
+      "must_mention": [
+        "Source"
+      ],
+      "question": "Does Prompting Master Brain wire its core Health Scorecard deliverable?",
+      "scaffold": true
+    },
+    {
+      "id": "cov-wf-05",
+      "question": "What verified domain guidance covers the workflow: Optimize token efficiency, prompt caching placement, and coding agent instruction files such as CLAUDE.md and AGENTS.md?",
+      "expected_note": "OpenAI and Codex Prompt Engineering",
+      "must_mention": [
+        "prompt caching",
+        "CLAUDE.md",
+        "AGENTS.md"
+      ],
+      "scaffold": false,
+      "authorship": "automated",
+      "coverage_kind": "workflow",
+      "coverage_matched": false
+    },
+    {
+      "id": "cov-wf-01",
+      "question": "What verified domain guidance covers the workflow: Author model-specific system prompts, XML or Markdown delimiters, and few-shot examples for Claude, Gemini, and Codex?",
+      "expected_note": "Claude Prompting Best Practices",
+      "must_mention": [
+        "system prompt"
+      ],
+      "scaffold": false,
+      "authorship": "automated",
+      "coverage_kind": "workflow",
+      "coverage_matched": true,
+      "must_cite": "src-02"
+    },
+    {
+      "id": "cov-wf-02",
+      "question": "What verified domain guidance covers the workflow: Translate and adapt existing prompts across Claude, Gemini, and Codex while preserving output contracts and tool-calling behavior?",
+      "expected_note": "OpenAI and Codex Prompt Engineering",
+      "must_mention": [
+        "Tool use",
+        "Function calling"
+      ],
+      "scaffold": false,
+      "authorship": "automated",
+      "coverage_kind": "workflow",
+      "coverage_matched": true,
+      "must_cite": "src-09"
+    },
+    {
+      "id": "cov-wf-03",
+      "question": "What verified domain guidance covers the workflow: Configure structured JSON outputs, function calling schemas, and reasoning or thinking effort parameters per provider?",
+      "expected_note": "OpenAI and Codex Prompt Engineering",
+      "must_mention": [
+        "JSON Schema",
+        "Structured Outputs",
+        "Reasoning effort"
+      ],
+      "scaffold": false,
+      "authorship": "automated",
+      "coverage_kind": "workflow",
+      "coverage_matched": true,
+      "must_cite": "src-09"
+    },
+    {
+      "id": "cov-wf-04",
+      "question": "What verified domain guidance covers the workflow: Diagnose prompt failure modes such as instruction drift, over-verbosity, tool misuse, and refusal sensitivity using side-by-side evals?",
+      "expected_note": "OpenAI and Codex Prompt Engineering",
+      "must_mention": [
+        "tool calls"
+      ],
+      "scaffold": false,
+      "authorship": "automated",
+      "coverage_kind": "workflow",
+      "coverage_matched": true,
+      "must_cite": "src-14"
+    },
+    {
+      "id": "cov-deliv-01",
+      "question": "What verified domain evidence supports the deliverable: Cross-model prompting comparison matrix covering Claude, Gemini, and Codex?",
+      "expected_note": "OpenAI and Codex Prompt Engineering",
+      "must_mention": [
+        "claude",
+        "Codex"
+      ],
+      "scaffold": false,
+      "authorship": "automated",
+      "coverage_kind": "deliverable",
+      "coverage_matched": true,
+      "must_cite": "src-09"
+    },
+    {
+      "id": "eval-01-claude-prompt-engineering-scope",
+      "question": "When is prompt engineering not the best way to address a failing evaluation or meet a success criterion in Claude applications?",
+      "expected_note": "Claude Prompt Engineering Overview",
+      "must_cite": "src-01",
+      "must_mention": [
+        "prompt engineering",
+        "latency and cost",
+        "choosing a different model"
+      ],
+      "scaffold": false,
+      "authorship": "automated",
+      "review_status": "automated, not human reviewed"
+    },
+    {
+      "id": "eval-02-claude-model-specific-techniques",
+      "question": "How should you treat a Claude prompting technique that explicitly names a specific model before reusing it elsewhere?",
+      "expected_note": "Claude Prompting Best Practices",
+      "must_cite": "src-02",
+      "must_mention": [
+        "measured on that model",
+        "your own evaluations",
+        "another model"
+      ],
+      "scaffold": false,
+      "authorship": "automated",
+      "review_status": "automated, not human reviewed"
+    },
+    {
+      "id": "eval-03-claude-automated-grading",
+      "question": "How should evaluation questions be structured for automated grading in Claude test suites?",
+      "expected_note": "Claude Evaluation and Testing Guide",
+      "must_cite": "src-03",
+      "must_mention": [
+        "automated grading",
+        "multiple-choice",
+        "string match",
+        "LLM-graded"
+      ],
+      "scaffold": false,
+      "authorship": "automated",
+      "review_status": "automated, not human reviewed"
+    },
+    {
+      "id": "eval-04-gemini-decisions-api",
+      "question": "When should you use a specialized Gemini model instead of standard JSON Schema structured outputs for classification or scoring tasks?",
+      "expected_note": "Gemini Structured Output",
+      "must_cite": "src-05",
+      "must_mention": [
+        "calibrated confidence",
+        "zero output tokens",
+        "Gemini Decision 1",
+        "Decisions API"
+      ],
+      "scaffold": false,
+      "authorship": "automated",
+      "review_status": "automated, not human reviewed"
+    },
+    {
+      "id": "eval-05-gemini-thinking-signatures",
+      "question": "Where do thought signatures appear in the Gemini Interactions API, and do they appear on standard function calls?",
+      "expected_note": "Gemini Thinking and Reasoning",
+      "must_cite": "src-06",
+      "must_mention": [
+        "google_search_call",
+        "google_search_result",
+        "standard function calls"
+      ],
+      "scaffold": false,
+      "authorship": "automated",
+      "review_status": "automated, not human reviewed"
+    },
+    {
+      "id": "eval-06-gemini-4-shared-context-window",
+      "question": "How is the context window allocated across input, thinking, and output tokens in Gemini 4 models?",
+      "expected_note": "Gemini Long Context Prompting",
+      "must_cite": "src-07",
+      "must_mention": [
+        "1M-token context window",
+        "1M output tokens",
+        "long decode"
+      ],
+      "scaffold": false,
+      "authorship": "automated",
+      "review_status": "automated, not human reviewed"
+    }
+  ],
+  "schema": "brainstein.eval-suite.v1",
+  "slug": "prompting-master-brain"
+}

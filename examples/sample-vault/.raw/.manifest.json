@@ -1,0 +1,18 @@
+{
+  "scaffold_history": [
+    {
+      "client": "sample-vault",
+      "client_name": "Sample Client",
+      "owner": "Sample Owner",
+      "created": "2026-05-16"
+    }
+  ],
+  "sources": [
+    {
+      "path": ".raw/sources/sample-source.md",
+      "sha256": "a4706113f33281f2651f8804f07ab741ecf4e54673d08bee9fe735dc0e0464c7",
+      "retrieved": "2026-05-16",
+      "source_type": "fixture"
+    }
+  ]
+}

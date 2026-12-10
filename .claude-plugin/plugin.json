@@ -1,0 +1,32 @@
+{
+  "name": "prompting-master-brain",
+  "version": "0.1.0",
+  "description": "Source-cited prompt engineering brain for Claude, Gemini, and OpenAI Codex: cross-model comparison matrix, prompt playbooks, migration checklists, debugging fixes, and eval rubrics as an Obsidian vault plus agent skills.",
+  "author": {
+    "name": "Daniel Agrici",
+    "url": "https://github.com/AgriciDaniel"
+  },
+  "homepage": "https://github.com/AgriciDaniel/prompting-master-brain",
+  "repository": "https://github.com/AgriciDaniel/prompting-master-brain",
+  "license": "MIT",
+  "keywords": [
+    "prompting-master-brain",
+    "prompt-engineering",
+    "claude",
+    "gemini",
+    "codex",
+    "openai",
+    "anthropic",
+    "obsidian",
+    "agent-skills",
+    "claude-code",
+    "prompt-library",
+    "llm-evaluation",
+    "structured-outputs",
+    "system-prompts",
+    "ai-agents"
+  ],
+  "skills": [
+    "./"
+  ]
+}

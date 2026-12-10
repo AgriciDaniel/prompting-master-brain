@@ -1,0 +1,34 @@
+---
+type: "note"
+title: "{{title}}"
+domain: "Cross-model prompt engineering, system instructions, structured outputs, tool use, and evaluation workflows for Anthropic Claude, Google Gemini, and OpenAI Codex"
+status: "draft"
+created: "{{date}}"
+updated: "{{date}}"
+tags:
+  - "domain/cross-model-prompt-engineering-system-instructions-structured-ou"
+  - "type/note"
+  - "confidence/practitioner"
+confidence: "practitioner"
+related:
+  - "[[Index]]"
+source_urls: []
+---
+
+# {{title}}
+
+Confidence tag: practitioner.
+
+Replace the confidence tag with exactly one of evidence-based, practitioner, contested, or folklore before adding domain claims.
+
+## Compiled Truth
+
+Write the current sourced truth here.
+
+## Related
+
+- [[Index]]
+
+## Timeline
+
+- {{date}} - Note created.
